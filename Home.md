@@ -1,2 +1,1 @@
-# Really Small Configuration Management
- 
+# Lightweight Java Configuration Management
